@@ -66,35 +66,27 @@ General format
 
 Sections 
 --------
-**Crystal Region** 
-
-* *Purpose*: Defines the lattice properties and boundary conditions of the crystal.
+**Crystal Region:** defines the lattice properties and boundary conditions of the crystal.
 
 * *Tag*: 
 
   * *Region* (marks the start of this section).
 
-**Stacking Fault Tetrahedron**
-
-* *Purpose*: Configures stacking fault tetrahedrons (SFTs).
+**Stacking Fault Tetrahedron:** configures stacking fault tetrahedrons (SFTs).
 
 * *Tags*: 
 
   * *nTetrahedron*: Specifies the number of tetrahedrons to generate (e.g., 1).
   * *Tetrahedron*: Labels the start of a tetrahedron definition
 
-**Dislocation Loop**
-
-* *Purpose*: Defines dislocation loops.
+**Dislocation Loop:** defines dislocation loops.
 
 * *Tags*:
 
   * *nLoop*: Specifies the number of dislocation loops (e.g., 1).
   * *Loop*: Labels the start of a dislocation loop definition.
 
-**Dislocation Helix**
-
-* *Purpose*: Defines dislocation helix.  
+**Dislocation Helix:** defines dislocation helix.  
 
 * *Tags*:
 
